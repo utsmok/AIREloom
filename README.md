@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **This repository is archived.** AIREloom now lives in the
+> [bibliofabric monorepo](https://github.com/utsmok/bibliofabric) under
+> `packages/aireloom`. Docs: <https://utsmok.github.io/bibliofabric/aireloom/>.
+> The PyPI package name is unchanged: `pip install aireloom`.
+
 # AIREloom: Asynchronous Python client for the OpenAIRE API
 
 <p align="center"><img src="https://github.com/user-attachments/assets/54a7de2e-9469-4d81-ba33-788a5a0aa753" alt="AIREloom logo" height="393" width="500" /></p>
